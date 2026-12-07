@@ -32,7 +32,7 @@
   "keywords": [],
   "license": "GPL-3.0-or-later",
   "devDependencies": {
-    "chokidar": "^4.0.3",
+    "chokidar": "^6.0.0",
     "electron": "^45.2.3",
     "electron-builder": "^26.0.12",
     "png2icons": "^2.0.1"
